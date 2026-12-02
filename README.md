@@ -81,11 +81,11 @@ Honestly, it’s kind of a dream job.
 ## Recent GitHub Blog posts:
 
 <!--START_SECTION:feed-->
-* [Game Off 2026: The theme is SHIFT](https:&#x2F;&#x2F;github.blog&#x2F;open-source&#x2F;gaming&#x2F;game-off-2026-the-theme-is-shift&#x2F;)
-* [Dungeons &amp; Desktops: 10 roguelikes that never die (because their communities won’t let them)](https:&#x2F;&#x2F;github.blog&#x2F;open-source&#x2F;gaming&#x2F;dungeons-desktops-10-roguelikes-that-never-die-because-their-communities-wont-let-them&#x2F;)
-* [Dungeons &amp; Desktops: Building a procedurally generated roguelike with GitHub Copilot CLI](https:&#x2F;&#x2F;github.blog&#x2F;ai-and-ml&#x2F;github-copilot&#x2F;dungeons-desktops-building-a-procedurally-generated-roguelike-with-github-copilot-cli&#x2F;)
-* [Register now for OpenClaw: After Hours @ GitHub](https:&#x2F;&#x2F;github.blog&#x2F;open-source&#x2F;register-now-for-openclaw-after-hours-github&#x2F;)
-* [Light waves, rising tides, and drifting ships: Game Off 2025 winners](https:&#x2F;&#x2F;github.blog&#x2F;open-source&#x2F;gaming&#x2F;light-waves-rising-tides-and-drifting-ships-game-off-2025-winners&#x2F;)
+* [More agents, fewer blind spots: Inside GitHub Copilot code review](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;github-copilot&#x2F;more-agents-fewer-blind-spots-inside-github-copilot-code-review&#x2F;)
+* [Private vulnerability reporting is reshaping open source security on GitHub](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;vulnerability-research&#x2F;private-vulnerability-reporting-is-reshaping-open-source-security-on-github&#x2F;)
+* [Art of play in the age of AI](https:&#x2F;&#x2F;blog.github.com&#x2F;news-insights&#x2F;company-news&#x2F;art-of-play-in-the-age-of-ai&#x2F;)
+* [How to choose the next safe step in application modernization](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;github-copilot&#x2F;how-to-choose-the-next-safe-step-in-application-modernization&#x2F;)
+* [These are the gifts developers will actually want](https:&#x2F;&#x2F;blog.github.com&#x2F;news-insights&#x2F;company-news&#x2F;these-are-the-gifts-developers-will-actually-want&#x2F;)
 <!--END_SECTION:feed-->
 
 ## Recent publications:
