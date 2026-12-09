@@ -81,11 +81,11 @@ Honestly, it’s kind of a dream job.
 ## Recent GitHub Blog posts:
 
 <!--START_SECTION:feed-->
+* [Secure your repository in two minutes with gh secure](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;secure-your-repository-in-two-minutes-gh-secure&#x2F;)
 * [Copilot Fusion: #1 among coding agents, at one-third the cost](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;copilot-fusion-1-among-coding-agents-at-one-third-the-cost&#x2F;)
 * [How do you build securely when AI is writing more of the code?](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;application-security&#x2F;how-do-you-build-securely-when-ai-is-writing-more-of-the-code&#x2F;)
 * [More agents, fewer blind spots: Inside GitHub Copilot code review](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;github-copilot&#x2F;more-agents-fewer-blind-spots-inside-github-copilot-code-review&#x2F;)
 * [Private vulnerability reporting is reshaping open source security on GitHub](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;vulnerability-research&#x2F;private-vulnerability-reporting-is-reshaping-open-source-security-on-github&#x2F;)
-* [Art of play in the age of AI](https:&#x2F;&#x2F;blog.github.com&#x2F;news-insights&#x2F;company-news&#x2F;art-of-play-in-the-age-of-ai&#x2F;)
 <!--END_SECTION:feed-->
 
 ## Recent publications:
