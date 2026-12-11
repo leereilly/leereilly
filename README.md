@@ -81,11 +81,11 @@ Honestly, it’s kind of a dream job.
 ## Recent GitHub Blog posts:
 
 <!--START_SECTION:feed-->
+* [Update on the May 2026 GitHub security incident](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;update-on-the-may-2026-github-security-incident&#x2F;)
 * [GitHub availability report: November 2026](https:&#x2F;&#x2F;blog.github.com&#x2F;news-insights&#x2F;company-news&#x2F;github-availability-report-november-2026&#x2F;)
 * [Creative coding from algoraves to quantum computing](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;generative-ai&#x2F;podcast-from-algoraves-to-quantum-computing&#x2F;)
 * [12 years of the GitHub Security Bug Bounty program](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;2026-12-10-12-years-of-the-github-security-bug-bounty-program&#x2F;)
 * [Secure your repository in two minutes with gh secure](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;secure-your-repository-in-two-minutes-gh-secure&#x2F;)
-* [Copilot Fusion: #1 among coding agents, at one-third the cost](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;copilot-fusion-1-among-coding-agents-at-one-third-the-cost&#x2F;)
 <!--END_SECTION:feed-->
 
 ## Recent publications:
