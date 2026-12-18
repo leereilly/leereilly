@@ -81,11 +81,11 @@ Honestly, it’s kind of a dream job.
 ## Recent GitHub Blog posts:
 
 <!--START_SECTION:feed-->
+* [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day&#x2F;)
 * [How to use evals to make GitHub Copilot more effective](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;github-copilot&#x2F;how-to-use-evals-to-make-github-copilot-more-effective&#x2F;)
 * [How GitHub Copilot Fusion can save energy on coding agent tasks](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;github-copilot&#x2F;how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks&#x2F;)
 * [Update on the May 2026 GitHub security incident](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;update-on-the-may-2026-github-security-incident&#x2F;)
 * [GitHub availability report: November 2026](https:&#x2F;&#x2F;blog.github.com&#x2F;news-insights&#x2F;company-news&#x2F;github-availability-report-november-2026&#x2F;)
-* [Creative coding from algoraves to quantum computing](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;generative-ai&#x2F;podcast-from-algoraves-to-quantum-computing&#x2F;)
 <!--END_SECTION:feed-->
 
 ## Recent publications:
