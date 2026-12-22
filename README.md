@@ -1,100 +1,81 @@
-<img src="contribution-graph.svg" width="100%">
+## 👋🏻 Hey, I'm Lee
 
-## 👋🏻 Hey, I’m Lee
+I've been at [GitHub](https://github.com/github) since 2011. I started out writing code for GitHub Enterprise and have since had a hand in everything from launching GitHub Copilot to organizing the world's largest Git-themed conference.
 
-Program Manager, Engineer, Developer Advocate, marketer, and experimenter working at the edge of AI-assisted software development at GitHub.
+These days I work in Developer Relations, where I get to experiment with the latest AI models and coding agents, support open source maintainers, and give developers interesting excuses to build things.
 
-I’ve been at GitHub since 2011, wearing many hats (and still collecting more). I work at the intersection of engineering, product, developer relations, and community... building tools and bringing developers together through programs, events, and experiments.
+I've also become considerably more ambitious about what constitutes a weekend project.
 
-Currently exploring what software development looks like in the age of AI - shipping projects, organizing events like Git Merge, GitHub Universe, Game Off, and helping create the spaces where developers thrive. Focused on  ███ ██ and ██ ██ ███████ rn.
+### Lately
 
-Honestly, it’s kind of a dream job.
+I've been spending a lot of time with GitHub Copilot CLI, building custom agents, experimenting with autonomous development, and revisiting ideas that have been sitting in my backlog for the better part of a decade.
 
-## Top 10 ships
+A few recent results:
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://twitter.com/search?q=skyline.github.com&src=typed_query"><img width="100%" src="images/skyline.gif"></a><br><sup><strong>Website:</strong> GitHub Skyline</sup>
-    <td width="50%"><a href="https://twitter.com/github/status/1306586113293729795"><img width="100%" src="images/cli.gif"></a><br><sup><strong>Product launch:</strong> GitHub CLI 1.0</sup></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://x.com/github/status/1409883156333879300"><img width="100%" src="images/copilot.gif"></a><br><sup><strong>Product launch:</strong> GitHub Copilot</sup>
-    <td width="50%"><a href="https://git-merge.com/"><img width="100%" src="images/git-merge.png"></a><br><sup><strong>Event organizer:</strong> Git Merge 2022</sup></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://twitter.com/github/status/1455272696577761289"><img width="100%" src="images/game-off.gif"></a><br><sup><strong>Game Jam:</strong> Game Off organizer + creative</sup></td>
-    <td width="50%"><a href="https://twitter.com/search?q=from%3Agithub%20hacktoberfest&src=typed_query"><img width="100%" src="images/hactoberfest.png"></a><br><sup><strong>Hackathon:</strong> Hacktoberfest co-organizer</sup></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://twitter.com/github/status/1384130507898720262"><img width="100%" src="images/nasa-jpl.gif"></a><br><sup><strong>Video:</strong> NASA JPL</sup></td>
-    <td width="50%"><a href="https://twitter.com/github/status/1374087749234528260"><img width="100%" src="images/ctf.gif"></a><br><sup><strong>Creative:</strong> GitHub CTF</sup></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://twitter.com/github/status/572862961850589184"><img width="100%" src="images/epic.gif"></a><br><sup><strong>Video:</strong> Epic Games & Unreal Engine on the 'Hub</sup></td>
-    <td width="50%"><a href="https://twitter.com/github/status/131433236306993152"><img width="100%" src="images/enterprise.png"></a><br><sup><strong>Engineer:</strong> GitHub Enterprise</sup></td>
-  </tr>
-</table>
+- **[GitHub Dungeons](https://github.com/leereilly/gh-dungeons)** turns your codebase into a playable roguelike. Every commit generates a different dungeon. I even built a [custom agent](https://github.com/leereilly/gh-dungeons/blob/main/.github/agents/dungeon-scribe.agent.md) to document how it works.
+- **[The Long Shift](https://leereilly.itch.io/the-long-shift)** is a retro arcade game built with Godot and Copilot. Two buttons, 22 levels, and a [473-line prompt](https://github.com/leereilly/the-long-shift/blob/main/prompt.txt).
+- **[Dev Tartan](https://github.com/leereilly/dev-tartan)** generates a unique Scottish tartan from your GitHub username. An important contribution to my country's digital infrastructure.
 
-## Featured personal open source projects
+<p align="center">
+  <a href="https://leereilly.itch.io/the-long-shift">
+    <img src="https://img.itch.zone/aW1nLzMzMTMxMzM5LmdpZg%3D%3D/original/cEILhZ.gif" width="32%" alt="The Long Shift in amber CRT mode">
+    <img src="https://img.itch.zone/aW1nLzMzMTMxMzQ1LmdpZg%3D%3D/original/hn42W7.gif" width="32%" alt="The Long Shift in green terminal mode">
+    <img src="https://img.itch.zone/aW1nLzMzMTMxMzg2LmdpZg%3D%3D/original/YJF6MU.gif" width="32%" alt="The Long Shift in synthwave mode">
+  </a>
+  <br>
+  <sub><a href="https://leereilly.itch.io/the-long-shift">Play The Long Shift</a> · <a href="https://github.com/leereilly/the-long-shift">View source</a></sub>
+</p>
 
-### iOS Apps
+### A few things I've helped ship at GitHub
 
-- **[GitHub Status Monitor](https://github.com/leereilly/github-status-monitor-ios)** – a native iOS app for monitoring and alerting on GitHub infrastructure in real time 🟢 🟡 🔴
+| | |
+| :--- | :--- |
+| [GitHub Copilot](https://github.com/features/copilot) | Helped launch GitHub's AI pair programmer. |
+| [GitHub Skyline](https://skyline.github.com/) | Turned a year's worth of contributions into a 3D city. |
+| [GitHub CLI](https://cli.github.com/) | Helped launch `gh` 1.0. Still one of my favorite tools. |
+| [Game Off](https://itch.io/jam/game-off-2026) | Run GitHub's annual game jam. Fourteen years and counting. |
+| [Git Merge](https://git-merge.com/) | Organized a conference dedicated to the world's favorite distributed version control system. |
+| [Hacktoberfest](https://hacktoberfest.com/) | Co-organized a month-long celebration of open source. |
+| [GitHub Enterprise](https://github.com/enterprise) | Wrote code that people paid actual money for. |
 
-### macOS apps
+### Other questionable uses of perfectly good technology
 
-- **[GitHub Status Bar](https://github.com/leereilly/github-status-bar)** – View GitHub activity directly from the macOS menu bar.
+- [Graphsay](https://github.com/leereilly/graphsay) · `cowsay` for GitHub contribution graphs.
+- [GitHub Firehose](https://github.com/leereilly/gh-firehose) · Live GitHub activity on a rotating ASCII globe.
+- [GitHub Pong 3D](https://github.com/leereilly/3dpingpong) · A game of Pong controlled with your eyebrows.
+- [GitHub Yule Log](https://github.com/leereilly/gh-yule-log) · A fireplace for your terminal.
+- [GitHub High Scores](https://github.com/leereilly/github-high-scores) · Your contribution graph, circa 1985.
 
-### GitHub CLI extensions
+Or, if you're already in a Git repository and have a few minutes to spare:
 
-- **[GitHub Changelog](https://github.com/leereilly/gh-changelog)** - View the latest GitHub Changelog entries directly in your terminal.
-- **[GitHub Dungeons](https://github.com/leereilly/gh-dungeons)** – A GitHub-themed dungeon crawler built during a game jam.
-- **[GitHub Yule Log](https://github.com/leereilly/gh-yule-log)** – A Yule log extension for GitHub CLI. ̶Y̶u̶l̶e̶ You'll love it! 🪵 🔥
+```sh
+gh extension install leereilly/gh-dungeons
+gh dungeons
+```
 
-### Chrome extensions
+Good luck. Your codebase has bugs.
 
-- **[GitHub Issues Focus](https://github.com/leereilly/github-issue-focus)** – Stay focused on the issues that matter most.
+### Writing
 
-### CLI apps
+I occasionally write about AI-assisted development, creative coding, open source, and the wonderful things people build with GitHub.
 
-- **[Graphsay](https://github.com/leereilly/graphsay)** - Like `cowsay`, but for generating animated messages in GitHub contribution graphs to export as SVG, GIF, WebP, or MP4.
+- [Dungeons & Desktops: Building a procedurally generated roguelike with GitHub Copilot CLI](https://blog.github.com/ai-and-ml/github-copilot/dungeons-desktops-building-a-procedurally-generated-roguelike-with-github-copilot-cli/)
 
-### Windows apps
+[More on the GitHub Blog ↗](https://github.blog/author/leereilly/)
 
-- **[MTGA Fullscreen Helper](https://github.com/leereilly/MTGAFullscreenHelper)** – A Windows tray application that automatically keeps Magic: The Gathering Arena in fullscreen mode on ultrawide displays
+<details>
+<summary>🧬 Previously, in a completely different career...</summary>
 
-### Web apps
+Before GitHub, I worked in bioinformatics and co-authored a few scientific publications.
 
-- **[Dev Tartan](https://github.com/leereilly/dev-tartan)** - Generates a unique, deterministic tartan pattern from any GitHub username. 
+- [Los Alamos hepatitis C virus sequence and human immunology databases](https://pubmed.ncbi.nlm.nih.gov/17626595/)
+- [The complete genome sequence of Bacillus thuringiensis Al Hakam](https://pubmed.ncbi.nlm.nih.gov/17337577/)
+- [Pathogenomic sequence analysis of Bacillus cereus and Bacillus thuringiensis isolates closely related to Bacillus anthracis](https://pubmed.ncbi.nlm.nih.gov/16621833/)
 
-### Silly hackathon entries
+I've since become much more interested in fixing software bugs.
 
-- **[GitHub Firehose](https://github.com/leereilly/gh-firehose)** – A terminal-based visualization of real-time GitHub push events displayed on a rotating ASCII globe.
+</details>
 
-### Silly ame jam entries
+---
 
-- **[GitHub Pong 3D](https://github.com/leereilly/3dpingpong)** - A 3D pong game themed after the GitHub contribution graph, with webcam eyebrow-tracking controls. Built for a "Fork Off" challange.
-- **[GOTO Town](https://github.com/leereilly/goto-town)** - A ridiculous web game controlled with your eyes, brows, and bawls built for Jerbob's Silly Jam 2026.
-- **[PIXEL DUEL](https://github.com/leereilly/PIXEL-DUEL)** - A dueling pixel game built for Ludum Dare 38.
-- **[SN@KELIKE](https://github.com/leereilly/snakelike)** - A Snake x Roguelike mashup built for 7DRL 2026.
-
-## Recent GitHub Blog posts:
-
-<!--START_SECTION:feed-->
-* [Adding custom CodeQL queries to Code Scanning](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;adding-custom-codeql-queries-to-code-scanning&#x2F;)
-* [How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day&#x2F;)
-* [How to use evals to make GitHub Copilot more effective](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;github-copilot&#x2F;how-to-use-evals-to-make-github-copilot-more-effective&#x2F;)
-* [How GitHub Copilot Fusion can save energy on coding agent tasks](https:&#x2F;&#x2F;blog.github.com&#x2F;ai-and-ml&#x2F;github-copilot&#x2F;how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks&#x2F;)
-* [Update on the May 2026 GitHub security incident](https:&#x2F;&#x2F;blog.github.com&#x2F;security&#x2F;update-on-the-may-2026-github-security-incident&#x2F;)
-<!--END_SECTION:feed-->
-
-## Recent publications:
-
-Well, not exactly "recent", but these are from my former life working in bioinformatics.
-
-- 🦠 [Los Alamos hepatitis C virus sequence and human immunology databases: an expanding resource for antiviral research](https://pubmed.ncbi.nlm.nih.gov/17626595/)
-- 🧬 [The complete genome sequence of Bacillus thuringiensis Al Hakam](https://pubmed.ncbi.nlm.nih.gov/17337577/)
-- 🔬 [Pathogenomic sequence analysis of Bacillus cereus and Bacillus thuringiensis isolates closely related to Bacillus anthracis](https://pubmed.ncbi.nlm.nih.gov/16621833/)*
-
-<sup>* try saying <em>that</em> ten times fast!</sup>
-
+<sub>Made in Scotland. Running in California.</sub>
